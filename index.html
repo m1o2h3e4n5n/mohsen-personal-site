@@ -3,10 +3,157 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<title>سایت شخصی محسن</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وب‌سایت شخصی محسن</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Tahoma,Arial,sans-serif;
+ background:#101827;
+ color:#f1f3f5;
+ line-height:2;
+}
+header{
+ background:#172337;
+ padding:25px 18px;
+ text-align:center;
+ border-bottom:2px solid #c6a45c;
+}
+header h1{color:#e4c47d;font-size:27px}
+header p{color:#cbd5e1}
+nav{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:18px;
+ padding:15px;
+ background:#1d2b40;
+}
+nav a{
+ color:#f1f3f5;
+ text-decoration:none;
+}
+nav a:hover{color:#e4c47d}
+.hero{
+ text-align:center;
+ padding:65px 20px;
+ background:linear-gradient(140deg,#172337,#263b55);
+}
+.hero h2{font-size:28px;color:#e4c47d}
+.hero p{max-width:650px;margin:15px auto}
+.button{
+ display:inline-block;
+ padding:9px 24px;
+ margin-top:15px;
+ border-radius:8px;
+ background:#c6a45c;
+ color:#172337;
+ text-decoration:none;
+ font-weight:bold;
+}
+.container{
+ max-width:900px;
+ margin:auto;
+ padding:25px 18px;
+}
+h2.section-title{
+ color:#e4c47d;
+ border-bottom:1px solid #536176;
+ padding-bottom:10px;
+}
+.card{
+ background:#1d2b40;
+ padding:20px;
+ margin:18px 0;
+ border-radius:12px;
+ border:1px solid #34465d;
+}
+.card h3{color:#e4c47d}
+footer{
+ text-align:center;
+ padding:25px;
+ background:#172337;
+ color:#cbd5e1;
+ margin-top:30px;
+}
+</style>
 </head>
 <body>
-<h1>به سایت شخصی محسن خوش آمدید</h1>
-<p>این اولین سایت من است.</p>
+
+<header>
+<h1>وب‌سایت شخصی محسن</h1>
+<p>اندیشه، تجربه، آموزش و حرکت به سوی آینده</p>
+</header>
+
+<nav>
+<a href="#about">درباره من</a>
+<a href="#writing">نوشته‌ها</a>
+<a href="#experience">تجربیات</a>
+<a href="#shop">فروشگاه</a>
+<a href="#contact">ارتباط</a>
+</nav>
+
+<section class="hero">
+<h2>به دنیای محسن خوش آمدید</h2>
+<p>
+اینجا فضایی برای به اشتراک گذاشتن اندیشه‌ها،
+تجربیات، آموخته‌ها و ایده‌های تازه است.
+</p>
+<a class="button" href="#about">بیشتر با من آشنا شوید</a>
+</section>
+
+<div class="container">
+
+<section id="about">
+<h2 class="section-title">درباره من</h2>
+<div class="card">
+<h3>محسن؛ تجربه و اندیشه</h3>
+<p>
+به وب‌سایت شخصی من خوش آمدید.
+در اینجا درباره موضوعاتی که آموخته‌ام،
+تجربه کرده‌ام و به آن‌ها می‌اندیشم می‌نویسم.
+</p>
+</div>
+</section>
+
+<section id="writing">
+<h2 class="section-title">نوشته‌ها و دیدگاه‌ها</h2>
+<div class="card">
+<h3>اندیشه‌های شخصی</h3>
+<p>جایی برای انتشار نوشته‌ها، دیدگاه‌ها و تأملات شخصی.</p>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="section-title">تجربیات و آموزش‌ها</h2>
+<div class="card">
+<h3>آموخته‌های من</h3>
+<p>تجربیات عملی، آموزش‌های کاربردی و ایده‌های قابل اجرا.</p>
+</div>
+</section>
+
+<section id="shop">
+<h2 class="section-title">فروشگاه اینترنتی</h2>
+<div class="card">
+<h3>فروشگاه محسن</h3>
+<p>این بخش در آینده برای معرفی محصولات و فروش اینترنتی راه‌اندازی خواهد شد.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">ارتباط با من</h2>
+<div class="card">
+<p>برای ارتباط و تبادل نظر، از راه‌های ارتباطی که در آینده در این بخش قرار می‌گیرند استفاده کنید.</p>
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>© تمامی حقوق این وب‌سایت محفوظ است.</p>
+<p>ساخته شده با علاقه توسط محسن</p>
+</footer>
+
 </body>
 </html>
